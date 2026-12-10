@@ -3,6 +3,7 @@
 <!-- 每读完一篇，在下方加一条：
 - YYYY-MM-DD · [论文标题](链接) — 我读完后记住的一点。
 -->
+- 2026.12.10, [website](https://agentic-wam.github.io/), AW-0: Agentic World Action Models
 - 2026.12.02, [website](https://cleo.blog/), From Robot-Use To Robot-Dev Agents
 - 2026.11.30, [arXiv 26.07](https://arxiv.org/pdf/2607.20064), PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning
 - 2026.11.30, [pdf](https://openreview.net/pdf?id=zn3bDEHdtr), What Did We Learn from 20k Hours of Open-Source Robot Data?
