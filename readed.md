@@ -3,6 +3,7 @@
 <!-- 每读完一篇，在下方加一条：
 - YYYY-MM-DD · [论文标题](链接) — 我读完后记住的一点。
 -->
+- 2026.12.11, [arXiv 25.05](https://arxiv.org/abs/2505.23458), Diffusion Guidance Is a Controllable Policy Improvement Operator
 - 2026.12.10, [website](https://roboterax.github.io/Fast-RUA/), Fast-RUA
 - 2026.12.10, [website](https://agentic-wam.github.io/), AW-0: Agentic World Action Models
 - 2026.12.02, [website](https://cleo.blog/), From Robot-Use To Robot-Dev Agents
